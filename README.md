@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1672-richest-customer-wealth) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1700-number-of-students-unable-to-eat-lunch) |
+| [3349-adjacent-increasing-subarrays-detection-i](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/3349-adjacent-increasing-subarrays-detection-i) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Hash Table
 |  |
