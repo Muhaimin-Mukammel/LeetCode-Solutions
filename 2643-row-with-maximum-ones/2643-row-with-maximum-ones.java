@@ -13,8 +13,8 @@ class Solution {
             for(int j = 0; j < matrix[0].length; j++){
                 // Something that calculates number of one's per index array
                 if(matrix[i][j] == 1){
-                    map.put(i, map.getOrDefault(i, 0) + 1);
-                    currVal = map.getOrDefault(i, 0);
+                    currVal = map.getOrDefault(i, 0) + 1;
+                    map.put(i, currVal);
                 }
                 // finding the largest number of one's in a array in matrix
                 if(currVal > maxVal){
