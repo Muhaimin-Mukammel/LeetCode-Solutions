@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1672-richest-customer-wealth) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1700-number-of-students-unable-to-eat-lunch) |
+| [2643-row-with-maximum-ones](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [3349-adjacent-increasing-subarrays-detection-i](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/3349-adjacent-increasing-subarrays-detection-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/3487-maximum-unique-subarray-sum-after-deletion) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1672-richest-customer-wealth) |
+| [2643-row-with-maximum-ones](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/2643-row-with-maximum-ones) |
 ## Greedy
 |  |
 | ------- |
