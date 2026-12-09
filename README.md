@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/0509-fibonacci-number) |
+| [2739-total-distance-traveled](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/2739-total-distance-traveled) |
 ## Binary Search
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/0412-fizz-buzz) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/problems/Easy/1700-number-of-students-unable-to-eat-lunch) |
+| [2739-total-distance-traveled](https://github.com/Muhaimin-Mukammel/LeetCode-Solutions/tree/master/2739-total-distance-traveled) |
 ## Dynamic Programming
 |  |
 | ------- |
