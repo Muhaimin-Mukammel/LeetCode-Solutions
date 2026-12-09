@@ -3,8 +3,6 @@ class Solution {
         if(mainTank < 5){
             return mainTank*10;
         }
-        int updated = mainTank;
-        int ans = 0;
         int i = 0;
         while(mainTank < 0){
             if(i == 5){
@@ -12,9 +10,6 @@ class Solution {
                 additionalTank--;
             }
             mainTank--;
-            if(mainTank >= 0){
-                ans = ans + 10;
-            }
             i++;
         }
 
